@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nutriramonmedeiros.com.br/sitemap.xml
